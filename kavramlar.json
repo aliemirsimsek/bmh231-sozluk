@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile web sunucusu arasında veri alışverişini sağlayan temel iletişim protokolüdür.",
+    "ornek": "Tarayıcı adres çubuğuna bir site yazıldığında sunucuya GET isteği gönderilir."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe verdiği cevabın sonucunu gösteren üç haneli sayısal koddur.",
+    "ornek": "200 kodu sayfanın sorunsuz yüklendiğini, 404 ise sayfanın bulunamadığını gösterir."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını bilgisayarların anlayabileceği sayısal IP adreslerine çeviren sistemdir.",
+    "ornek": "bozok.edu.tr yazıldığında arka planda ilgili sunucunun IP adresine yönlendirilir."
+  },
+  {
+    "id": 4,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 4,
+    "tanim": "Web sayfalarının iskeletini ve içeriğini oluşturmak için kullanılan işaretleme dilidir.",
+    "ornek": "Başlıklar için h1, paragraflar için p etiketleri kullanılır."
+  },
+  {
+    "id": 5,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 4,
+    "tanim": "Tarayıcının HTML belgesini ağaç yapısında nesnelere dönüştürdüğü modeldir.",
+    "ornek": "JavaScript ile document.getElementById kullanarak sayfadaki bir yazıyı değiştirebiliriz."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin ne anlama geldiğini tarayıcıya ve arama motorlarına açıkça anlatan anlamlı etiketlerdir.",
+    "ornek": "Her yerde div kullanmak yerine header, nav, main ve footer etiketlerini kullanmak."
+  },
+  {
+    "id": 7,
+    "terim": "HTML Formu",
+    "ingilizce": "HTML Form",
+    "hafta": 5,
+    "tanim": "Kullanıcıdan metin, şifre veya seçim gibi verileri alıp sunucuya göndermeye yarayan yapıdır.",
+    "ornek": "Giriş ekranlarında form, input ve button etiketleriyle kullanıcı adı ve şifre alınır."
+  },
+  {
+    "id": 8,
+    "terim": "Web Erişilebilirliği",
+    "ingilizce": "Web Accessibility",
+    "hafta": 5,
+    "tanim": "Web sitelerinin engelli bireyler ve ekran okuyucular tarafından da sorunsuz kullanılabilmesidir.",
+    "ornek": "Görsellere alt niteliği ekleyerek ekran okuyucuların resmi seslendirmesini sağlamak."
+  },
+  {
+    "id": 9,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 6,
+    "tanim": "Stil verilecek HTML öğelerini etiket, sınıf veya kimlik adına göre hedefleyen kurallardır.",
+    "ornek": ".kutu seçicisi class değeri kutu olan tüm öğelerin rengini veya boyutunu değiştirir."
+  },
+  {
+    "id": 10,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 6,
+    "tanim": "HTML öğelerinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşmasını ifade eder.",
+    "ornek": "Bir butonun içini genişletmek için padding, diğer öğelerden uzaklaştırmak için margin verilir."
+  },
+  {
+    "id": 11,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 6,
+    "tanim": "Öğeleri tek boyutlu olarak yatay veya dikey eksende kolayca hizalamayı sağlayan CSS düzenidir.",
+    "ornek": "display: flex ve justify-content: space-between ile menü elemanlarını yan yana yaymak."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan ve taşıyan hafif metin tabanlı veri formatıdır.",
+    "ornek": "Sunucudan gelen kullanıcı bilgilerinin ad ve yas anahtarlarıyla tarayıcıya aktarılması."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Sayfayı tamamen yenilemeden arka planda sunucudan veri çekmeyi sağlayan JavaScript arayüzüdür.",
+    "ornek": "Arama kutusuna harf yazıldığında sunucudaki JSON dosyasından eşleşen kelimeleri getirmek."
+  },
+  {
+    "id": 14,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "Single Page Application (SPA)",
+    "hafta": 9,
+    "tanim": "Tek bir HTML sayfası yükleyip gezinme sırasında içeriği JavaScript ile dinamik güncelleyen web yapısıdır.",
+    "ornek": "Sayfalar arası geçişte tarayıcı yenilenmeden sadece orta alanın değişmesi."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün tekrar kullanılabilir ve bağımsız çalışabilen küçük parçalara bölünmüş halidir.",
+    "ornek": "Sitedeki üst menü veya ürün kartını tek bir bileşen olarak yazıp her sayfada çağırmak."
+  }
+]
