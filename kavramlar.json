@@ -1,54 +1,202 @@
-const kartListesi = document.querySelector(".kart-listesi");
-
-async function kavramlariYukle() {
-  kartListesi.textContent = "Kavramlar yükleniyor...";
-  try {
-    const yanit = await fetch("kavramlar.json");
-    if (!yanit.ok) throw new Error("HTTP " + yanit.status);
-    const kavramlar = await yanit.json();
-    kartlariCiz(kavramlar);
-  } catch (hata) {
-    kartListesi.textContent = "Kavramlar yüklenirken bir hata oluştu.";
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile web sunucusu arasında veri alışverişini sağlayan temel iletişim protokolüdür.",
+    "ornek": "Tarayıcı adres çubuğuna bir site yazıldığında sunucuya GET isteği gönderilir."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe verdiği cevabın sonucunu gösteren üç haneli sayısal koddur.",
+    "ornek": "200 kodu sayfanın sorunsuz yüklendiğini, 404 ise sayfanın bulunamadığını gösterir."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını bilgisayarların anlayabileceği sayısal IP adreslerine çeviren sistemdir.",
+    "ornek": "bozok.edu.tr yazıldığında arka planda ilgili sunucunun IP adresine yönlendirilir."
+  },
+  {
+    "id": 4,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 4,
+    "tanim": "Web sayfalarının iskeletini ve içeriğini oluşturmak için kullanılan işaretleme dilidir.",
+    "ornek": "Başlıklar için h1, paragraflar için p etiketleri kullanılır."
+  },
+  {
+    "id": 5,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 4,
+    "tanim": "Tarayıcının HTML belgesini ağaç yapısında nesnelere dönüştürdüğü modeldir.",
+    "ornek": "JavaScript ile document.getElementById kullanarak sayfadaki bir yazıyı değiştirebiliriz."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin ne anlama geldiğini tarayıcıya ve arama motorlarına açıkça anlatan anlamlı etiketlerdir.",
+    "ornek": "Her yerde div kullanmak yerine header, nav, main ve footer etiketlerini kullanmak."
+  },
+  {
+    "id": 7,
+    "terim": "HTML Formu",
+    "ingilizce": "HTML Form",
+    "hafta": 5,
+    "tanim": "Kullanıcıdan metin, şifre veya seçim gibi verileri alıp sunucuya göndermeye yarayan yapıdır.",
+    "ornek": "Giriş ekranlarında form, input ve button etiketleriyle kullanıcı adı ve şifre alınır."
+  },
+  {
+    "id": 8,
+    "terim": "Web Erişilebilirliği",
+    "ingilizce": "Web Accessibility",
+    "hafta": 5,
+    "tanim": "Web sitelerinin engelli bireyler ve ekran okuyucular tarafından da sorunsuz kullanılabilmesidir.",
+    "ornek": "Görsellere alt niteliği ekleyerek ekran okuyucuların resmi seslendirmesini sağlamak."
+  },
+  {
+    "id": 9,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 6,
+    "tanim": "Stil verilecek HTML öğelerini etiket, sınıf veya kimlik adına göre hedefleyen kurallardır.",
+    "ornek": ".kutu seçicisi class değeri kutu olan tüm öğelerin rengini veya boyutunu değiştirir."
+  },
+  {
+    "id": 10,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 6,
+    "tanim": "HTML öğelerinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşmasını ifade eder.",
+    "ornek": "Bir butonun içini genişletmek için padding, diğer öğelerden uzaklaştırmak için margin verilir."
+  },
+  {
+    "id": 11,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 6,
+    "tanim": "Öğeleri tek boyutlu olarak yatay veya dikey eksende kolayca hizalamayı sağlayan CSS düzenidir.",
+    "ornek": "display: flex ve justify-content: space-between ile menü elemanlarını yan yana yaymak."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan ve taşıyan hafif metin tabanlı veri formatıdır.",
+    "ornek": "Sunucudan gelen kullanıcı bilgilerinin ad ve yas anahtarlarıyla tarayıcıya aktarılması."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Sayfayı tamamen yenilemeden arka planda sunucudan veri çekmeyi sağlayan JavaScript arayüzüdür.",
+    "ornek": "Arama kutusuna harf yazıldığında sunucudaki JSON dosyasından eşleşen kelimeleri getirmek."
+  },
+  {
+    "id": 14,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "Single Page Application (SPA)",
+    "hafta": 9,
+    "tanim": "Tek bir HTML sayfası yükleyip gezinme sırasında içeriği JavaScript ile dinamik güncelleyen web yapısıdır.",
+    "ornek": "Sayfalar arası geçişte tarayıcı yenilenmeden sadece orta alanın değişmesi."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün tekrar kullanılabilir ve bağımsız çalışabilen küçük parçalara bölünmüş halidir.",
+    "ornek": "Sitedeki üst menü veya ürün kartını tek bir bileşen olarak yazıp her sayfada çağırmak."
+  },
+  {
+    "id": 16,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 6,
+    "tanim": "Satır ve sütunlardan oluşan iki boyutlu düzenli yerleşim planları kurmayı sağlayan CSS sistemidir.",
+    "ornek": "Kart listesini grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) ile ekrana göre sıralamak."
+  },
+  {
+    "id": 17,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 6,
+    "tanim": "Web sayfasının telefon, tablet ve bilgisayar gibi farklı ekran boyutlarına uyum sağlayıp okunaklı kalmasıdır.",
+    "ornek": "375 piksel genişliğindeki telefon ekranında kartların tek sütuna inip yatay kaydırma çıkmaması."
+  },
+  {
+    "id": 18,
+    "terim": "REST API Uç Noktası",
+    "ingilizce": "REST API Endpoint",
+    "hafta": 7,
+    "tanim": "İstemcilerin HTTP istekleriyle veri okuyabildiği veya işleyebildiği belirli URL adresleridir.",
+    "ornek": "/api/kavramlar adresine GET isteği göndererek kavram listesini JSON olarak almak."
+  },
+  {
+    "id": 19,
+    "terim": "İstemci Tarafında Render",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 10,
+    "tanim": "Sunucunun temel HTML ve JavaScript dosyasını gönderip sayfa içeriğinin tarayıcıda JavaScript ile üretilmesidir.",
+    "ornek": "Sayfa kaynağında boş bir div görünmesi ve kartların tarayıcıda JavaScript çalıştıktan sonra ekrana gelmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Sunucu Tarafında Render",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Kullanıcı her sayfa istediğinde verilerin sunucuda işlenip dolu HTML sayfasının üretilerek tarayıcıya gönderilmesidir.",
+    "ornek": "Haber veya ürün sayfası açıldığında içeriklerin henüz ilk yanıtta HTML kaynağında hazır gelmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Statik Site Üretimi ve Meta-Framework",
+    "ingilizce": "Static Site Generation (SSG) & Meta-Framework",
+    "hafta": 10,
+    "tanim": "SSG sayfa HTML'ini derleme sırasında önceden üretirken; Next.js veya Nuxt gibi meta-framework'ler yönlendirme, render seçimi ve optimizasyonu bir arada sunar.",
+    "ornek": "Blog veya tanıtım sayfasının önceden statik HTML olarak üretilip Next.js veya Nuxt ile sunulması."
+  },
+  {
+    "id": 22,
+    "terim": "Backend",
+    "ingilizce": "Backend (Server Side)",
+    "hafta": 11,
+    "tanim": "Kullanıcının doğrudan görmediği sunucu tarafıdır; gelen istekleri karşılar, yetki ve veri kontrolü yapar, iş kurallarını uygular ve yanıt üretir.",
+    "ornek": "Not girişi veya şifre kontrolünün tarayıcıda değil sunucuda yapılıp veritabanına kaydedilmesi."
+  },
+  {
+    "id": 23,
+    "terim": "Yönlendirme ve Ara Katman",
+    "ingilizce": "Routing & Middleware",
+    "hafta": 11,
+    "tanim": "Yönlendirme gelen istek adresini ve yöntemini ilgili işleve bağlar; ara katman ise asıl işlemden önce oturum, log veya doğrulama gibi ortak adımları çalıştırır.",
+    "ornek": "GET /api/kavramlar isteğini listeleme fonksiyonuna yönlendirmeden önce ara katmanda istek kaydı tutmak."
+  },
+  {
+    "id": 24,
+    "terim": "ORM ve MVC",
+    "ingilizce": "Object-Relational Mapping & Model-View-Controller",
+    "hafta": 11,
+    "tanim": "ORM veritabanı tablolarını kod nesneleriyle kullanmayı sağlar; MVC ise kodu veri modeli, görünüm ve denetleyici görevlerine ayırır.",
+    "ornek": "Denetleyicinin model üzerinden veriyi çekip görünüm şablonuna aktararak kullanıcıya yanıt döndürmesi."
+  },
+  {
+    "id": 25,
+    "terim": "Backend Framework Ekosistemi",
+    "ingilizce": "Backend Framework Ecosystem",
+    "hafta": 11,
+    "tanim": "Dil, çalışma ortamı, paket yöneticisi ve framework'ten oluşan sunucu geliştirme yapısıdır; Express, ASP.NET Core, Django, Laravel ve Spring Boot öne çıkan örneklerdir.",
+    "ornek": "Python ile Django veya C# ile ASP.NET Core kullanarak sunucu tarafında API ve web uygulaması geliştirmek."
   }
-}
-
-function kartlariCiz(liste) {
-  kartListesi.innerHTML = "";
-
-  liste.forEach((kavram) => {
-    const kart = document.createElement("article");
-    kart.className = "kart";
-
-    const baslik = document.createElement("h2");
-    baslik.textContent = kavram.terim + " ";
-
-    const ingilizce = document.createElement("span");
-    ingilizce.className = "ingilizce";
-    ingilizce.textContent = kavram.ingilizce;
-    baslik.appendChild(ingilizce);
-
-    const hafta = document.createElement("p");
-    hafta.className = "hafta-etiketi";
-    hafta.textContent = "Hafta " + kavram.hafta;
-
-    const tanim = document.createElement("p");
-    tanim.className = "tanim";
-    tanim.textContent = kavram.tanim;
-
-    const ornek = document.createElement("p");
-    ornek.className = "ornek";
-    const ornekBaslik = document.createElement("strong");
-    ornekBaslik.textContent = "Örnek: ";
-    ornek.appendChild(ornekBaslik);
-    ornek.appendChild(document.createTextNode(kavram.ornek));
-
-    kart.appendChild(baslik);
-    kart.appendChild(hafta);
-    kart.appendChild(tanim);
-    kart.appendChild(ornek);
-
-    kartListesi.appendChild(kart);
-  });
-}
-
-kavramlariYukle();
+]
