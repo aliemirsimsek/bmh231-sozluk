@@ -33,6 +33,22 @@ header .yazar {
   opacity: 0.9;
 }
 
+.tema-dugmesi {
+  margin-top: 12px;
+  padding: 6px 14px;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tema-dugmesi:hover {
+  background-color: #ffffff;
+  color: #1e3a5f;
+}
+
 .arac-cubugu {
   max-width: 1100px;
   margin: 20px auto 0 auto;
@@ -165,6 +181,54 @@ footer {
   text-align: center;
   padding: 16px;
   font-size: 0.9rem;
+}
+
+/* Koyu Tema */
+body.koyu-tema {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.koyu-tema .kart {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+body.koyu-tema .kart h2 {
+  color: #f8fafc;
+}
+
+body.koyu-tema .kart .ingilizce {
+  color: #94a3b8;
+}
+
+body.koyu-tema .kart .ornek {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  border-left-color: #38bdf8;
+}
+
+body.koyu-tema .sonuc-bilgisi {
+  color: #cbd5e1;
+}
+
+body.koyu-tema .arama-alani input[type="search"] {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+body.koyu-tema .hafta-dugmeleri button {
+  background-color: #1e293b;
+  border-color: #60a5fa;
+  color: #e2e8f0;
+}
+
+body.koyu-tema .hafta-dugmeleri button:hover,
+body.koyu-tema .hafta-dugmeleri button.secili {
+  background-color: #2563eb;
+  color: #ffffff;
 }
 
 @media (max-width: 480px) {
