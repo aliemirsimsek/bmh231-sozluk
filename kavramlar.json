@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Dil, çalışma ortamı, paket yöneticisi ve framework'ten oluşan sunucu geliştirme yapısıdır; Express, ASP.NET Core, Django, Laravel ve Spring Boot öne çıkan örneklerdir.",
     "ornek": "Python ile Django veya C# ile ASP.NET Core kullanarak sunucu tarafında API ve web uygulaması geliştirmek."
+  },
+  {
+    "id": 26,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama, yazma veya sayfa yükleme gibi etkileşimlerini yakalayıp ilgili fonksiyonu çalıştıran JavaScript yapısıdır.",
+    "ornek": "addEventListener('click', ...) ile bir düğmeye tıklandığında kartların filtrelenmesi."
+  },
+  {
+    "id": 27,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming (async/await)",
+    "hafta": 7,
+    "tanim": "Uzun süren işlemlerin (örneğin ağdan veri çekme) ekranı dondurmadan arka planda yürütülmesini sağlayan yaklaşımdır.",
+    "ornek": "async function ve await fetch() kullanarak JSON verisi gelene kadar sayfanın çalışmaya devam etmesi."
+  },
+  {
+    "id": 28,
+    "terim": "Yerel Depolama",
+    "ingilizce": "LocalStorage",
+    "hafta": 8,
+    "tanim": "Tarayıcı tarafında verilerin sayfa kapansa bile silinmeden anahtar-değer çifti olarak saklanmasını sağlar.",
+    "ornek": "Kullanıcının seçtiği koyu tema tercihinin tarayıcı yenilendiğinde de hatırlanması."
+  },
+  {
+    "id": 29,
+    "terim": "CORS",
+    "ingilizce": "Cross-Origin Resource Sharing",
+    "hafta": 8,
+    "tanim": "Bir web sayfasının farklı bir alan adındaki kaynaktan (API veya dosya) veri çekmesine izin verilip verilmeyeceğini belirleyen güvenlik mekanizmasıdır.",
+    "ornek": "GitHub Pages'teki bir sitenin başka bir sunucudaki API'den veri isterken tarayıcı kontrolüne takılması."
+  },
+  {
+    "id": 30,
+    "terim": "Web Güvenliği (XSS)",
+    "ingilizce": "Cross-Site Scripting (XSS)",
+    "hafta": 12,
+    "tanim": "Saldırganın web sayfasına zararlı JavaScript kodu enjekte ederek kullanıcı verilerini çalmasına yol açan güvenlik açığıdır.",
+    "ornek": "Kullanıcı girdisini innerHTML yerine textContent ile ekrana basarak bu açığa karşı önlem almak."
   }
 ]
