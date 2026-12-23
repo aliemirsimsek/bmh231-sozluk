@@ -2,6 +2,7 @@ const kartListesi = document.querySelector(".kart-listesi");
 const aramaKutusu = document.getElementById("arama-kutusu");
 const haftaDugmeleri = document.querySelectorAll(".hafta-dugmeleri button");
 const sonucSayisi = document.getElementById("sonuc-sayisi");
+const temaDugmesi = document.getElementById("tema-dugmesi");
 
 let tumKavramlar = [];
 let seciliHafta = "Tümü";
@@ -95,6 +96,16 @@ haftaDugmeleri.forEach((dugme) => {
     seciliHafta = dugme.textContent;
     listeyiGuncelle();
   });
+});
+
+temaDugmesi.addEventListener("click", () => {
+  document.body.classList.toggle("koyu-tema");
+
+  if (document.body.classList.contains("koyu-tema")) {
+    temaDugmesi.textContent = "Açık Tema";
+  } else {
+    temaDugmesi.textContent = "Koyu Tema";
+  }
 });
 
 kavramlariYukle();
